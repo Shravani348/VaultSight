@@ -49,6 +49,3 @@ This project is intended for academic and demonstration purposes. It does not us
 
 Under Development.
 
-## Team
-
-Final Year Engineering Project
