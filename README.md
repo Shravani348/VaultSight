@@ -328,10 +328,10 @@ npm run build
 
 | Role | Responsibilities |
 |---|---|
-| **Backend & Database Lead** | FastAPI architecture, SQLAlchemy integration, database schema design, migrations, and REST API endpoints |
-| **Frontend & Visualization Lead** | React + Vite architecture, Tailwind CSS v4 UI, Axios service integration, and analyst investigation views |
-| **Machine Learning & Analytics Lead** | Behavioral feature engineering, Isolation Forest anomaly detection, rule-based logic, and risk scoring |
-| **Simulation, DevOps & QA Lead** | Synthetic activity scenario generation, Docker Compose environment, integration verification, and documentation |
+| **Backend & Database** | FastAPI architecture, SQLAlchemy integration, database schema design, migrations, and REST API endpoints |
+| **Frontend & Visualization** | React + Vite architecture, Tailwind CSS v4 UI, Axios service integration, and analyst investigation views |
+| **Machine Learning & Analytics** | Behavioral feature engineering, Isolation Forest anomaly detection, rule-based logic, and risk scoring |
+| **Simulation, DevOps** | Synthetic activity scenario generation, Docker Compose environment, integration verification, and documentation |
 
 ---
 
