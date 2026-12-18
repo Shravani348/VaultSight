@@ -48,3 +48,4 @@ class User(Base):
         back_populates="assignee",
         foreign_keys="InvestigationCase.assigned_to",
     )
+    audit_logs = relationship("AuditLog", back_populates="user")
