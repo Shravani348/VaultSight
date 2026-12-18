@@ -1,6 +1,7 @@
 from datetime import datetime, timezone
 
 from sqlalchemy import Boolean, CheckConstraint, Column, DateTime, Integer, String, func, text
+from sqlalchemy.orm import relationship
 
 from app.database.connection import Base
 
@@ -40,4 +41,10 @@ class User(Base):
         nullable=False,
         default=lambda: datetime.now(timezone.utc),
         server_default=func.now(),
+    )
+
+    investigation_cases = relationship(
+        "InvestigationCase",
+        back_populates="assignee",
+        foreign_keys="InvestigationCase.assigned_to",
     )

@@ -76,3 +76,8 @@ class Alert(Base):
     )
 
     assessment = relationship("RiskAssessment", back_populates="alert")
+    investigation_case = relationship(
+        "InvestigationCase",
+        back_populates="alert",
+        uselist=False,
+    )
