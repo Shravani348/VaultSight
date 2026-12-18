@@ -103,3 +103,4 @@ class RiskAssessment(Base):
     )
 
     employee = relationship("Employee", back_populates="risk_assessments")
+    alert = relationship("Alert", back_populates="assessment", uselist=False)
