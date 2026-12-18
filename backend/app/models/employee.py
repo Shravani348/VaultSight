@@ -1,6 +1,7 @@
 from datetime import datetime, timezone
 
 from sqlalchemy import Boolean, CheckConstraint, Column, DateTime, Integer, String, func, text
+from sqlalchemy.orm import relationship
 
 from app.database.connection import Base
 
@@ -48,3 +49,5 @@ class Employee(Base):
         default=lambda: datetime.now(timezone.utc),
         server_default=func.now(),
     )
+
+    activity_logs = relationship("ActivityLog", back_populates="employee")
