@@ -38,3 +38,6 @@ simulator/output/*
 
 # Jupyter
 .ipynb_checkpoints/
+
+ml-engine/data/
+.ipynb_checkpoints/
