@@ -52,3 +52,4 @@ class Employee(Base):
 
     activity_logs = relationship("ActivityLog", back_populates="employee")
     behavior_profiles = relationship("BehaviorProfile", back_populates="employee")
+    risk_assessments = relationship("RiskAssessment", back_populates="employee")
